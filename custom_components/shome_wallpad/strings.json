@@ -1,0 +1,37 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect sHome account",
+        "description": "Enter the account used in the sHome app. Five wrong passwords lock the account for about 10 minutes.",
+        "data": {"user_id": "User ID", "password": "Password"}
+      },
+      "reauth_confirm": {
+        "title": "Sign in again",
+        "description": "sHome rejected the login. Enter the password again.",
+        "data": {"password": "Password"}
+      }
+    },
+    "error": {
+      "invalid_auth": "Login rejected. Check the account in the sHome app.",
+      "locked": "Login is temporarily locked. Wait at least 10 minutes.",
+      "cannot_connect": "Could not reach the sHome server."
+    },
+    "abort": {
+      "already_configured": "This account is already set up.",
+      "reauth_successful": "Signed in again."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "sHome wallpad options",
+        "data": {"scan_interval": "Poll interval (seconds)", "enable_door": "Add a button that opens the front door"},
+        "data_description": {
+          "scan_interval": "15 to 600 seconds. The server may block very frequent polling.",
+          "enable_door": "Anyone who can use this Home Assistant will be able to open the door."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "sHome 계정 연결",
+        "description": "직방 스마트홈(sHome) 앱에서 쓰는 계정을 입력하세요. 5번 틀리면 계정이 약 10분 잠깁니다.",
+        "data": {"user_id": "아이디", "password": "비밀번호"}
+      },
+      "reauth_confirm": {
+        "title": "다시 로그인",
+        "description": "sHome에서 로그인을 거부했습니다. 비밀번호를 다시 입력하세요.",
+        "data": {"password": "비밀번호"}
+      }
+    },
+    "error": {
+      "invalid_auth": "로그인이 거부되었습니다. 아이디와 비밀번호를 확인하고, sHome 앱에서 로그인되는지 확인하세요.",
+      "locked": "로그인이 일시적으로 잠겼습니다. 10분 이상 기다린 뒤 다시 시도하세요.",
+      "cannot_connect": "sHome 서버에 연결할 수 없습니다."
+    },
+    "abort": {
+      "already_configured": "이미 등록된 계정입니다.",
+      "reauth_successful": "다시 로그인했습니다."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "sHome 월패드 설정",
+        "data": {
+          "scan_interval": "상태 확인 주기(초)",
+          "enable_door": "현관문 열기 버튼 추가"
+        },
+        "data_description": {
+          "scan_interval": "15~600초. 너무 짧으면 직방 서버가 차단할 수 있습니다.",
+          "enable_door": "HA에 접근할 수 있는 사람은 누구나 문을 열 수 있게 됩니다."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "domain": "shome_wallpad",
+  "name": "sHome Wallpad",
+  "codeowners": [
+    "@dduneon"
+  ],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/dduneon/ha-shome-wallpad",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/dduneon/ha-shome-wallpad/issues",
+  "requirements": [],
+  "version": "0.1.1"
+}
